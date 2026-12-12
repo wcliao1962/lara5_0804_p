@@ -8,6 +8,6 @@
         }
     ],
     "require": {
-        "nesbot/carbon": "^2.39.2"
+        "nesbot/carbon": "^3.15.2"
     }
 }
